@@ -1,6 +1,6 @@
 
 [build-system]
-requires = ["setuptools>=69", "wheel"]
+requires = ["setuptools>=77", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -9,7 +9,7 @@ version = "0.1.0b3"
 description = "Modular OhamLab voice SDK: Hindi TTS, voice cloning, ASR, voice chat and training utilities"
 readme = "README.md"
 requires-python = ">=3.10"
-license = {text = "MIT"}
+license = "MIT"
 authors = [{name = "OhamLab"}]
 
 dependencies = [
